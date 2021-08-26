@@ -10,7 +10,7 @@
 
 Now, to get the command line utilities you can get the "pre-built" windows RTL-SDR files 
 
- 1. Get prebuilt binaries: [here](http://sdr.osmocom.org/trac/attachment/wiki/rtl-sdr/RelWithDebInfo.zip).
+ 1. Get prebuilt binaries: [here](https://ftp.osmocom.org/binaries/windows/rtl-sdr/).
  2. Extract the files and open it in the command line (Start > Run > CMD).
 
 The files inside the x32/x64 directories are as follows:
