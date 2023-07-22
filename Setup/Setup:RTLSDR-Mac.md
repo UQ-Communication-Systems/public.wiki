@@ -4,14 +4,21 @@ For Mac OSX, RTL SDR is most easily installed by getting a pre-packaged GQRX pac
  
 ## Getting the binary
 
-### Method 1: Macports (Preferred!)
+### Method 1: Brew (Preferred 2021 onwards)
+
+* Install Brew, and use `brew install librtlsdr`
+* Then test the binary. Open Terminal, and type
+`rtl_test -t`
+* Similarly, you can install GQRX with `brew install gqrx`. This is the spectrum visualiser.
+
+### Method 2: Macports (Preferred - pre 2021)
 
 * Build using macports. After installing macports succesfully, run `port install rtl-sdr`
 * Then test the binary. Open Terminal, and type
 `rtl_test -t`
-* Similarly can run `port install gqrx` and get the GQRX visualizer.
+* Similarly can run `port install gqrx` and get the GQRX visualiser.
 
-### Method 2 (For old Mac OS X - pre Mavericks)
+### Method 3 (For old Mac OS X - pre Mavericks)
 
  1.  Download from the installer from the official website: <http://gqrx.dk/download>. This works well for  Mac OS X from version 10.5 to 10.8 - NOT 10.9 Mavericks (or higher). 
  2. Install it (copy it to "Applications")
