@@ -21,7 +21,7 @@ The next step is plotting the spectrum, and this is covered in [Plotting Spectru
 
 ## Python
 
-See the python notebook for a "pure python" version of read_complex_byte: [read_complex_byte](https://github.com/UQ-Communication-Systems/public/blob/master/python/read_complex_byte.ipynb)
+See the python notebook for a "pure python" version of read_complex_byte: [Reading Data in Python](https://github.com/UQ-Communication-Systems/public/blob/master/python/python-Data-Loading.ipynb)
 
 After loading the data, the next step is plotting the spectrum, and this is covered in [Plotting Spectrum Using PWelch](Guide-Pwelch-Usage).
 
