@@ -1,12 +1,26 @@
-(Based on [Install Gnuradio Guide](http://gnuradio.org/redmine/projects/gnuradio/wiki/InstallingGR) ).
+In most Linux distributions, the recommended way to install RTLSDR is to use your system packages. For examples
 
-For Linux, the following instructions are best suited when installing on your own Linux system. If you are wanting to use the pre-configured Virtual Machine, then it might seem a little convoluted to do this. Although, as a bit of trivia, these are the steps used to set up the pre-configured Virtual Machine.
+* Fedora: sudo dnf install rtl-sdr
+* Ubuntu: sudo apt-get -y install rtl-sdr
+* Others: check the rtlsdr page, or install from source.
 
-For Linux, RTL SDR is most easily installed by getting the `build-gnuradio` script from SBRAC. 
+This installs quite a few utilities including:
 
-`$ wget http://www.sbrac.org/files/build-gnuradio && chmod a+x ./build-gnuradio && ./build-gnuradio`
+```
+/usr/bin/rtl_adsb
+/usr/bin/rtl_biast
+/usr/bin/rtl_eeprom
+/usr/bin/rtl_fm
+/usr/bin/rtl_power
+/usr/bin/rtl_sdr
+/usr/bin/rtl_tcp
+/usr/bin/rtl_test
+```
 
-NOTE: The build gnuradio script takes a significant time to download and build all the required packages. The documentation says it might take several hours to complete! It is known to work on basically all versions of Ubuntu and Fedora (and more!).
+
+You might also want to install Gnuradio at the same time as RTL-SDR: [Install Gnuradio Guide](https://wiki.gnuradio.org/index.php/InstallingGR).
+
+There are also VMs which configure all of this - and can be found [here](https://github.com/bastibl/instant-gnuradio).
 
 ## Testing installation
 
