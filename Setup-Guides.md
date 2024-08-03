@@ -14,9 +14,7 @@ In this course, all material will aim to be both MATLAB and Octave compatible. M
 
 If you would like to use Octave in this course, here are some setup guides:
 
-* [Windows](./Setup:Octave-Windows)
-* [Mac OS X](./Setup:Octave-Mac)
-* [Linux](./Setup:Octave-Linux)
+* [Setup Octave](./Setup:Octave) for Windows, Linux, Mac or BSD.
 
 # Setting up GnuRadio
 
