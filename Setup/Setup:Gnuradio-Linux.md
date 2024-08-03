@@ -1,5 +1,0 @@
-In the past installing a recent version of Gnuradio was a little difficult, and the recommended way was to build it from source. Two scripts included build-gnuradio from SBRAC as well as PyBOMBS.  It's good to look at the [Install Gnuradio](https://wiki.gnuradio.org/index.php/InstallingGR) page for Gnuradio first.
-
-There is also the specific Gnuradio for Linux page [here](https://wiki.gnuradio.org/index.php?title=LinuxInstall).
-
-You can start `gnuradio-companion`, which is the graphical front-end to flow chart generation. In *companion* you generate python "glue" to connect modules together. Most basic communication systems can be built completely inside this system. It's also possible to build your own blocks which can be connected together as well. Your blocks can be built using Python or C++.
