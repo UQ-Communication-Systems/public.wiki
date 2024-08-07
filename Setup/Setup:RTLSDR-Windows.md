@@ -1,6 +1,6 @@
 (This guide is based on [this page](http://rtlsdr.org/softwarewindows) from [rtlsdr.org](rtlsdr.org). If there are any ambiguities, please check the original source)
 
-Please be noted, there two two different aims of using this rtl-sdr
+Please be noted, there **two different aims** of using this rtl-sdr
 
  1. Monitor the spectrum via AirSpy by running SDRsharp.exe. 
     * After opening the AirSpay interference, make sure you click left-top corner, select source, and configure your monitoring device as **rtl-sdr USB**.
