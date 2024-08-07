@@ -1,5 +1,16 @@
 (This guide is based on [this page](http://rtlsdr.org/softwarewindows) from [rtlsdr.org](rtlsdr.org). If there are any ambiguities, please check the original source)
 
+Please be noted, there two two different aims of using this rtl-sdr
+
+ 1. Monitor the spectrum via AirSpy by running SDRsharp.exe. 
+    > After opening the AirSpay interference, make sure you click left-top corner, select source, and configure your monitoring device as rtl-sdr USB.
+    > Parameter: Remember to select proper centre frequency and bandwidth for the specific signal you are looking. Adjust the RF gain to visualize its 
+      spectrum.
+ 2. Collect the signal in the air by executing commands.
+    > If the AirSpy is running, the command line would not work as both AirSpy and rtl-test are using the same device, so you need to close the AirSpy to 
+      execute batch commands in CMD 
+
+
 ## Steps to install
 
  1. Download the [Windows SDR Software Package](https://airspy.com/?ddownload=3130) from AirSpy's site. This will get you a ZIP file called `sdrsharp-x86.zip`.
