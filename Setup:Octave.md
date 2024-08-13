@@ -5,9 +5,9 @@ Octave is a Scientific programming language which runs on Linux, Mac, BSD and Wi
 
 To set up Octave, you can either use the standalone Octave, or one that runs in a Jupyter like notebook (xeus-octave).
 
-* Octave Standalone: (Download)[https://octave.org/download] the latest version of Octave (currently version 9.2.0 in 2024). Use the guide for your operating system on that page. 
+* Octave Standalone: [Download](https://octave.org/download) the latest version of Octave (currently version 9.2.0 in 2024). Use the guide for your operating system on that page. 
 * Octave Standalone: If your operating system has a package manager, you might be able to install in that. e.g. `apt-get install octave`, `yum install octave`, `brew install octave`, `port install octave`.
-* Xeus-Octave: (Install)[https://xeus-octave.readthedocs.io/en/latest/installation.html] using the install scripts. Xeus is recommended to be installed using either conda or mamba. It seems to work well on each operating system.
+* Xeus-Octave: [Install](https://xeus-octave.readthedocs.io/en/latest/installation.html) using the install scripts. Xeus is recommended to be installed using either conda or mamba. It seems to work well on each operating system.
 
 ## Testing Octave
 
