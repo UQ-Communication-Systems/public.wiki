@@ -13,16 +13,20 @@ To set up Octave, you can either use the standalone Octave, or one that runs in 
 
 After installation, run Octave and test if you can run the following code:
 
+```matlab
     x = randn(1, 101);
     plot(x);
+```
 
 (A plot should come up, which looks like a random line).
 
 Secondly, for Communication systems we need a few toolboxes, like the signal processing and communications toolboxes. You can test if these are active using the following code:
 
+```matlab
     x = randn(1, 101);
     [y, shifts] = xcorr(x);
     plot(shifts, y, 'r.:');
+```
 
 ## Exporting figures from Octave
 
