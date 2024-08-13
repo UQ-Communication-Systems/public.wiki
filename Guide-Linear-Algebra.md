@@ -4,6 +4,8 @@ Imagine we have two vectors `[0,2,5,8]` and `[0.5,1.8,11,15.3]` and we would lik
 
 # y = mx
 
+In Python:
+
 ```python
 # Least Squares
 import numpy as np
@@ -17,6 +19,8 @@ m = np.linalg.lstsq(x_dash, y, rcond=None)[0]
 
 print(m)
 ```
+
+In Matlab:
 
 ```matlab
 % Least Squares
