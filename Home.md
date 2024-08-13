@@ -29,4 +29,4 @@ In the repository you may also find several code snippets used in lectures.
 
 * [Plotting Spectrum Using PWelch](Guide-Pwelch-Usage)
 * [Exporting Figures in Octave](Guide-Exporting-Figures-Octave)
-* Making graphs look nice
+
