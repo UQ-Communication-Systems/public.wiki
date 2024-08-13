@@ -1,4 +1,4 @@
-After recording the samples using `rtl_sdr`, you will get a dump file (eg dump.bin), where the data is stored as 8-bit complex data. This is data which has alternating bytes of real and imaginary.
+After recording the samples using `rtl_sdr`, you will get a dump file (eg dump.bin), where the data is stored as 8-bit complex data (total 2 bytes per sample). This is data which has alternating bytes of real and imaginary.
 
 You can process this data off-line in many languages. Below are some instructions for Malab/Octave and Python.
 
@@ -17,11 +17,15 @@ The size of `x`, should be 1x *number of samples captured*. You can see the firs
 
     octave:1> x(1)
 
-The next step is plotting the spectrum, and this is covered in [Plotting Spectrum Using PWelch](Guide-Pwelch-Usage).
-
 ## Python
 
-See the python notebook for a "pure python" version of read_complex_byte: [Reading Data in Python](https://github.com/UQ-Communication-Systems/public/blob/master/python/python-Data-Loading.ipynb)
+```python
+import loadutil
+x = loadutil.read_complex_byte('dump.bin')
+```
+
+You can download the `loadutil.py` module [here](https://github.com/UQ-Communication-Systems/public/raw/master/python/loadutil.py). Also, see the python notebook more information about read_complex_byte: [Reading Data in Python](https://github.com/UQ-Communication-Systems/public/blob/master/python/python-Data-Loading.ipynb)
+
+# Next Steps
 
 After loading the data, the next step is plotting the spectrum, and this is covered in [Plotting Spectrum Using PWelch](Guide-Pwelch-Usage).
-
