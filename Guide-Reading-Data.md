@@ -11,7 +11,7 @@ x = read_complex_byte('dump.bin');
 size(x);
 ```
 
-To get `read_complex_byte`, get `read_complex_byte.m` from [this repository](https://github.com/UQ-Communication-Systems/public/blob/master/examples/read_complex_byte.m). 
+To get `read_complex_byte`, get `read_complex_byte.m` from [this repository](https://github.com/UQ-Communication-Systems/public/raw/master/matlab/read_complex_byte.m). 
 
 Note: you must be in the same directory as the dump.bin, or you need to specify the full path name. Also, the extension can be anything, typically in this class we will be using _.bin_ or _.dat_ extensions.
 
