@@ -11,7 +11,7 @@ x = read_complex_byte('dump.bin');
 size(x);
 ```
 
-To get `read_complex_byte`, get `read_complex_byte.m` from [this repository](https://github.com/UQ-Communication-Systems/public/raw/master/matlab/read_complex_byte.m). 
+To get `read_complex_byte`, get `read_complex_byte.m` from [this repository](https://github.com/UQ-Communication-Systems/public/raw/main/matlab/read_complex_byte.m). 
 
 Note: you must be in the same directory as the dump.bin, or you need to specify the full path name. Also, the extension can be anything, typically in this class we will be using _.bin_ or _.dat_ extensions.
 
@@ -29,7 +29,7 @@ x = loadutil.read_complex_byte('dump.bin')
 x.shape
 ```
 
-You can download the `loadutil.py` module [here](https://github.com/UQ-Communication-Systems/public/raw/master/python/loadutil.py). Also, see the python notebook more information about read_complex_byte: [Reading Data in Python](https://github.com/UQ-Communication-Systems/public/blob/master/python/python-Data-Loading.ipynb)
+You can download the `loadutil.py` module [here](https://github.com/UQ-Communication-Systems/public/raw/main/python/loadutil.py). Also, see the python notebook more information about read_complex_byte: [Reading Data in Python](https://github.com/UQ-Communication-Systems/public/blob/main/python/python-Data-Loading.ipynb)
 
 The first sample can be accessed using `x[0]`, as Python uses 0 as the first index of an array/list/vector.
 
