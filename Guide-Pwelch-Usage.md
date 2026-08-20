@@ -35,6 +35,11 @@ If you are using a real signal (baseband), then you should use
 If you are using Python, the same function is shown below:
 
 ```python
+    import scipy.signal as signal
+    import numpy as np
+    import matplotlib.pyplot as plt
+
+
     fs = 2.048e6
     f, Pxx = signal.welch(z, fs, nperseg=1024, return_onesided=False)
     plt.plot(np.fft.fftshift(f), np.fft.fftshift(20*np.log10(Pxx)))
